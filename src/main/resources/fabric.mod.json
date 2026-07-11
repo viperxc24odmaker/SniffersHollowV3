@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "sniffers_hollow",
+  "version": "${version}",
+  "name": "Sniffer's Hollow",
+  "description": "A cozy-spooky mod: the gentle, glowing Hollow Sniffer that befriends you and sniffs out treasure.",
+  "authors": ["PixelForge"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pixelforge.sniffershollow.SniffersHollow"],
+    "client": ["com.pixelforge.sniffershollow.SniffersHollowClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
